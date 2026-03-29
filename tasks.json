@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1774745388321,
+    "text": "Practice coding",
+    "completed": false,
+    "createdAt": "2026-03-29T00:49:48.321Z"
+  },
+  {
+    "id": 1774745398457,
+    "text": "Read textbook",
+    "completed": false,
+    "createdAt": "2026-03-29T00:49:58.457Z"
+  },
+  {
+    "id": 1774745622078,
+    "text": "Research about JSON",
+    "completed": false,
+    "createdAt": "2026-03-29T00:53:42.078Z"
+  }
+]
